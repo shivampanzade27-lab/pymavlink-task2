@@ -2,8 +2,7 @@ import math
 import time
 from pymavlink import mavutil
 
-# Use "udpin:0.0.0.0:14550" when Mission Planner forwards UDP 14550.
-# If Mission Planner is DISCONNECTED, you can try "tcp:127.0.0.1:5760".
+
 CONNECTION_STRING = "udpin:0.0.0.0:14551"
 TARGET_ALT_M = 10.0
 
